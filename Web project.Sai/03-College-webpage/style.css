@@ -1,0 +1,100 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6fb;
+    color: #1f2937;
+    line-height: 1.6;
+}
+
+.site-header {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+}
+
+.site-header h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.navbar a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.navbar a:hover {
+    background-color: #facc15;
+    color: #111827;
+}
+
+.container {
+    max-width: 960px;
+    margin: 30px auto;
+    padding: 0 16px;
+}
+
+.welcome-box {
+    background-color: #ffffff;
+    border-left: 6px solid #1e3a8a;
+    border-radius: 8px;
+    padding: 24px;
+    margin-bottom: 30px;
+}
+
+.welcome-box h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    margin-bottom: 8px;
+    color: #1e3a8a;
+}
+
+#courses h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    margin-bottom: 16px;
+    color: #1e3a8a;
+}
+
+.courses-grid {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.course-card {
+    flex: 1 1 250px;
+    background-color: #ffffff;
+    border: 2px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.course-card h3 {
+    color: #0f766e;
+    margin-bottom: 8px;
+}
+
+.site-footer {
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+    background-color: #e2e8f0;
+    color: #334155;
+    font-size: 14px;
+}
